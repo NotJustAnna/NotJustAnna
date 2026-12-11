@@ -31,11 +31,11 @@ at **[notjustanna.net](https://notjustanna.net)**.
 
 <!-- BLOG:START -->
 <!-- updated automatically — don't touch -->
+- [Every Claro router has a second job.](https://notjustanna.net/post/every-claro-router-has-a-second-job/)
+- [Jailbreaking my Kindle was the easy part.](https://notjustanna.net/post/jailbreaking-my-kindle-was-the-easy-part/)
 - [Lenovo, I love you, but can you stop making your laptops so finicky with chargers?](https://notjustanna.net/post/lenovo-i-love-you-but/)
 - [My laptop can&apos;t tell its lid is closed. It&apos;s a server now.](https://notjustanna.net/post/my-laptop-is-a-server-now/)
 - [The Skylake i3 Paradox](https://notjustanna.net/post/the-skylake-i3-paradox/)
-- [I Built a Discord AI Assistant.](https://notjustanna.net/post/i-built-a-discord-ai-assistant/)
-- [I&apos;m half giving up on Kubernetes. But only half.](https://notjustanna.net/post/half-giving-up-on-k8s/)
 <!-- BLOG:END -->
 
 ---
