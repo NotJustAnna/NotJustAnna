@@ -31,11 +31,11 @@ at **[notjustanna.net](https://notjustanna.net)**.
 
 <!-- BLOG:START -->
 <!-- updated automatically — don't touch -->
+- [I wish I could throw my Minecraft account in the trash.](https://notjustanna.net/post/minecraft-account-in-the-trash/)
 - [Nobody Won the JDK Wars.](https://notjustanna.net/post/nobody-won-the-jdk-wars/)
 - [On trusting Bluesky, with asterisks](https://notjustanna.net/post/on-bluesky-with-asterisks/)
 - [Expose a curious child to a .bat file.](https://notjustanna.net/post/expose-a-curious-child-to-a-bat-file/)
 - [Every Claro router has a second job.](https://notjustanna.net/post/every-claro-router-has-a-second-job/)
-- [Jailbreaking my Kindle was the easy part.](https://notjustanna.net/post/jailbreaking-my-kindle-was-the-easy-part/)
 <!-- BLOG:END -->
 
 ---
