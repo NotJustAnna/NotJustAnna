@@ -31,11 +31,11 @@ at **[notjustanna.net](https://notjustanna.net)**.
 
 <!-- BLOG:START -->
 <!-- updated automatically — don't touch -->
+- [Inception Labs, we will miss you.](https://notjustanna.net/post/inception-labs-we-will-miss-you/)
 - [It Was, In Fact, Oracle&apos;s Problem](https://notjustanna.net/post/it-was-in-fact-oracles-problem/)
 - [State of the Homelab 2026: I mostly deleted things.](https://notjustanna.net/post/state-of-the-homelab-2026/)
 - [I left Minecraft for TerraFirmaCraft&apos;s cousin.](https://notjustanna.net/post/i-left-minecraft-for-terrafirmacrafts-cousin/)
 - [I wish I could throw my Minecraft account in the trash.](https://notjustanna.net/post/minecraft-account-in-the-trash/)
-- [Nobody Won the JDK Wars.](https://notjustanna.net/post/nobody-won-the-jdk-wars/)
 <!-- BLOG:END -->
 
 ---
